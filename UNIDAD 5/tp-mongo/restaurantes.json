@@ -1,0 +1,3147 @@
+[
+  {
+    "_id": 1,
+    "nombre": "La Esquina Porteña",
+    "menu": [
+      {
+        "nombre": "Ojo de bife con papas rústicas",
+        "precio": 18500,
+        "descripcion": "Corte grillado acompañado de papas al romero.",
+        "categoria": "plato principal",
+        "observacion": "Punto de cocción a elección"
+      },
+      {
+        "nombre": "Milanesa napolitana",
+        "precio": 14200,
+        "descripcion": "Milanesa cubierta con salsa de tomate y mozzarella.",
+        "categoria": "plato principal",
+        "observacion": "Incluye guarnición"
+      },
+      {
+        "nombre": "Flan casero",
+        "precio": 5200,
+        "descripcion": "Flan de vainilla con dulce de leche.",
+        "categoria": "postre",
+        "observacion": "Preparación casera"
+      },
+      {
+        "nombre": "Brownie con helado",
+        "precio": 5900,
+        "descripcion": "Brownie de chocolate acompañado de helado.",
+        "categoria": "postre",
+        "observacion": "Servido frío y caliente"
+      },
+      {
+        "nombre": "Limonada de menta",
+        "precio": 3900,
+        "descripcion": "Limonada natural con menta fresca.",
+        "categoria": "bebida",
+        "observacion": "Sin alcohol"
+      },
+      {
+        "nombre": "Agua mineral",
+        "precio": 2500,
+        "descripcion": "Agua mineral con o sin gas.",
+        "categoria": "bebida",
+        "observacion": "Presentación individual"
+      },
+      {
+        "nombre": "Risotto de hongos",
+        "precio": 11900,
+        "descripcion": "Arroz cremoso con hongos de estación.",
+        "categoria": "vegetariana",
+        "observacion": "Sin carnes"
+      },
+      {
+        "nombre": "Ensalada de estación vegana",
+        "precio": 9800,
+        "descripcion": "Vegetales frescos, legumbres y semillas.",
+        "categoria": "vegana",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Pollo grillado con vegetales",
+        "precio": 13900,
+        "descripcion": "Pollo a la plancha con vegetales asados.",
+        "categoria": "sin TACC",
+        "observacion": "Consultar protocolo de manipulación"
+      }
+    ],
+    "informacion": {
+      "direccion": "Av. Maipú 1450, Vicente López",
+      "telefono": "+54-114-7952101",
+      "horarios": {
+        "apertura": "11:00",
+        "cierre": "22:00"
+      },
+      "metodosDePago": [
+        "Efectivo",
+        "Tarjeta de débito",
+        "Tarjeta de crédito",
+        "Transferencia"
+      ]
+    },
+    "serviciosAdicionales": [
+      "pago con QR",
+      "catering",
+      "estacionamiento",
+      "opciones veganas",
+      "opciones sin TACC",
+      "espacio para eventos privados"
+    ],
+    "promociones": [
+      {
+        "nombre": "Beneficio para grupos",
+        "motivo": "Promoción para mesas de cuatro personas o más.",
+        "porcentaje": 20,
+        "fechaInicio": "2026-11-01",
+        "fechaFin": "2026-11-15"
+      }
+    ],
+    "resenias": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "eventosEspeciales": [
+      {
+        "nombre": "Degustaciones",
+        "descripcion": "Degustación guiada de una selección de platos y bebidas de la casa.",
+        "fecha": "2026-11-01",
+        "horario": "18:00",
+        "reserva": false
+      }
+    ]
+  },
+  {
+    "_id": 2,
+    "nombre": "Verde Oliva",
+    "menu": [
+      {
+        "nombre": "Pesca del día al limón",
+        "precio": 16800,
+        "descripcion": "Filet con hierbas frescas, limón y vegetales asados.",
+        "categoria": "plato principal",
+        "observacion": "Consultar disponibilidad"
+      },
+      {
+        "nombre": "Pollo mediterráneo",
+        "precio": 13900,
+        "descripcion": "Suprema con tomates, aceitunas y cous cous.",
+        "categoria": "plato principal",
+        "observacion": "Contiene aceitunas"
+      },
+      {
+        "nombre": "Flan casero",
+        "precio": 5200,
+        "descripcion": "Flan de vainilla con dulce de leche.",
+        "categoria": "postre",
+        "observacion": "Preparación casera"
+      },
+      {
+        "nombre": "Brownie con helado",
+        "precio": 5900,
+        "descripcion": "Brownie de chocolate acompañado de helado.",
+        "categoria": "postre",
+        "observacion": "Servido frío y caliente"
+      },
+      {
+        "nombre": "Limonada de menta",
+        "precio": 3900,
+        "descripcion": "Limonada natural con menta fresca.",
+        "categoria": "bebida",
+        "observacion": "Sin alcohol"
+      },
+      {
+        "nombre": "Agua mineral",
+        "precio": 2500,
+        "descripcion": "Agua mineral con o sin gas.",
+        "categoria": "bebida",
+        "observacion": "Presentación individual"
+      },
+      {
+        "nombre": "Risotto de hongos",
+        "precio": 11900,
+        "descripcion": "Arroz cremoso con hongos de estación.",
+        "categoria": "vegetariana",
+        "observacion": "Sin carnes"
+      },
+      {
+        "nombre": "Ensalada de estación vegana",
+        "precio": 9800,
+        "descripcion": "Vegetales frescos, legumbres y semillas.",
+        "categoria": "vegana",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Pollo grillado con vegetales",
+        "precio": 13900,
+        "descripcion": "Pollo a la plancha con vegetales asados.",
+        "categoria": "sin TACC",
+        "observacion": "Consultar protocolo de manipulación"
+      }
+    ],
+    "informacion": {
+      "direccion": "Av. del Libertador 2200, Olivos",
+      "telefono": "+54-114-7943202",
+      "horarios": {
+        "apertura": "12:00",
+        "cierre": "23:00"
+      },
+      "metodosDePago": [
+        "Efectivo",
+        "Tarjeta de débito",
+        "Tarjeta de crédito",
+        "Transferencia"
+      ]
+    },
+    "serviciosAdicionales": [
+      "espacio para eventos privados",
+      "shows en vivo",
+      "pago con QR"
+    ],
+    "promociones": [
+      {
+        "nombre": "Promo de la casa",
+        "motivo": "Beneficio en platos seleccionados de la carta.",
+        "porcentaje": 15,
+        "fechaInicio": "2026-12-04",
+        "fechaFin": "2026-12-18"
+      }
+    ],
+    "resenias": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "eventosEspeciales": [
+      {
+        "nombre": "Música en vivo",
+        "descripcion": "Presentación musical en vivo durante el servicio.",
+        "fecha": "2026-12-08",
+        "horario": "18:00",
+        "reserva": true
+      }
+    ]
+  },
+  {
+    "_id": 3,
+    "nombre": "Nori House",
+    "menu": [
+      {
+        "nombre": "Sushi variado  piezas",
+        "precio": 17200,
+        "descripcion": "Selección de rolls, nigiris y sashimis frescos.",
+        "categoria": "plato principal",
+        "observacion": "La selección puede variar"
+      },
+      {
+        "nombre": "Ramen de miso",
+        "precio": 14800,
+        "descripcion": "Caldo de miso con fideos, vegetales y huevo.",
+        "categoria": "plato principal",
+        "observacion": "Servido caliente"
+      },
+      {
+        "nombre": "Flan casero",
+        "precio": 5200,
+        "descripcion": "Flan de vainilla con dulce de leche.",
+        "categoria": "postre",
+        "observacion": "Preparación casera"
+      },
+      {
+        "nombre": "Brownie con helado",
+        "precio": 5900,
+        "descripcion": "Brownie de chocolate acompañado de helado.",
+        "categoria": "postre",
+        "observacion": "Servido frío y caliente"
+      },
+      {
+        "nombre": "Limonada de menta",
+        "precio": 3900,
+        "descripcion": "Limonada natural con menta fresca.",
+        "categoria": "bebida",
+        "observacion": "Sin alcohol"
+      },
+      {
+        "nombre": "Agua mineral",
+        "precio": 2500,
+        "descripcion": "Agua mineral con o sin gas.",
+        "categoria": "bebida",
+        "observacion": "Presentación individual"
+      },
+      {
+        "nombre": "Risotto de hongos",
+        "precio": 11900,
+        "descripcion": "Arroz cremoso con hongos de estación.",
+        "categoria": "vegetariana",
+        "observacion": "Sin carnes"
+      },
+      {
+        "nombre": "Ensalada de estación vegana",
+        "precio": 9800,
+        "descripcion": "Vegetales frescos, legumbres y semillas.",
+        "categoria": "vegana",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Pollo grillado con vegetales",
+        "precio": 13900,
+        "descripcion": "Pollo a la plancha con vegetales asados.",
+        "categoria": "sin TACC",
+        "observacion": "Consultar protocolo de manipulación"
+      }
+    ],
+    "informacion": {
+      "direccion": "Rawson 1800, Martínez",
+      "telefono": "+54-114-7934303",
+      "horarios": {
+        "apertura": "13:00",
+        "cierre": "24:00"
+      },
+      "metodosDePago": [
+        "Efectivo",
+        "Tarjeta de débito",
+        "Tarjeta de crédito",
+        "Transferencia"
+      ]
+    },
+    "serviciosAdicionales": [
+      "opciones sin TACC",
+      "espacio para eventos privados",
+      "shows en vivo",
+      "opciones veganas"
+    ],
+    "promociones": [
+      {
+        "nombre": "Beneficio de mediodía",
+        "motivo": "Precio promocional en un menú de mediodía.",
+        "porcentaje": 10,
+        "fechaInicio": "2026-11-07",
+        "fechaFin": "2026-11-21"
+      }
+    ],
+    "resenias": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "eventosEspeciales": [
+      {
+        "nombre": "Noches temáticas",
+        "descripcion": "Propuesta gastronómica con menú y ambientación especial.",
+        "fecha": "2026-11-15",
+        "horario": "18:00",
+        "reserva": false
+      }
+    ]
+  },
+  {
+    "_id": 4,
+    "nombre": "Pasta e Basta",
+    "menu": [
+      {
+        "nombre": "Ravioles de ricota",
+        "precio": 12500,
+        "descripcion": "Pasta casera rellena con ricota y espinaca.",
+        "categoria": "plato principal",
+        "observacion": "Salsa a elección"
+      },
+      {
+        "nombre": "Pizza margarita",
+        "precio": 11800,
+        "descripcion": "Masa de fermentación lenta, tomate, mozzarella y albahaca.",
+        "categoria": "plato principal",
+        "observacion": "Horneada a la piedra"
+      },
+      {
+        "nombre": "Flan casero",
+        "precio": 5200,
+        "descripcion": "Flan de vainilla con dulce de leche.",
+        "categoria": "postre",
+        "observacion": "Preparación casera"
+      },
+      {
+        "nombre": "Brownie con helado",
+        "precio": 5900,
+        "descripcion": "Brownie de chocolate acompañado de helado.",
+        "categoria": "postre",
+        "observacion": "Servido frío y caliente"
+      },
+      {
+        "nombre": "Limonada de menta",
+        "precio": 3900,
+        "descripcion": "Limonada natural con menta fresca.",
+        "categoria": "bebida",
+        "observacion": "Sin alcohol"
+      },
+      {
+        "nombre": "Agua mineral",
+        "precio": 2500,
+        "descripcion": "Agua mineral con o sin gas.",
+        "categoria": "bebida",
+        "observacion": "Presentación individual"
+      },
+      {
+        "nombre": "Risotto de hongos",
+        "precio": 11900,
+        "descripcion": "Arroz cremoso con hongos de estación.",
+        "categoria": "vegetariana",
+        "observacion": "Sin carnes"
+      },
+      {
+        "nombre": "Ensalada de estación vegana",
+        "precio": 9800,
+        "descripcion": "Vegetales frescos, legumbres y semillas.",
+        "categoria": "vegana",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Pollo grillado con vegetales",
+        "precio": 13900,
+        "descripcion": "Pollo a la plancha con vegetales asados.",
+        "categoria": "sin TACC",
+        "observacion": "Consultar protocolo de manipulación"
+      }
+    ],
+    "informacion": {
+      "direccion": "Alberdi 900, Florida",
+      "telefono": "+54-114-7925404",
+      "horarios": {
+        "apertura": "11:00",
+        "cierre": "22:00"
+      },
+      "metodosDePago": [
+        "Efectivo",
+        "Tarjeta de débito",
+        "Tarjeta de crédito",
+        "Transferencia"
+      ]
+    },
+    "serviciosAdicionales": [
+      "pago con tarjeta",
+      "catering",
+      "shows en vivo",
+      "opciones sin TACC",
+      "estacionamiento",
+      "opciones veganas"
+    ],
+    "promociones": [
+      {
+        "nombre": "Descuento entre semana",
+        "motivo": "Descuento especial válido de lunes a jueves.",
+        "porcentaje": 25,
+        "fechaInicio": "2026-12-10",
+        "fechaFin": "2026-12-24"
+      }
+    ],
+    "resenias": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "eventosEspeciales": [
+      {
+        "nombre": "Happy hour",
+        "descripcion": "Promociones especiales en bebidas y opciones seleccionadas.",
+        "fecha": "2026-12-22",
+        "horario": "18:00",
+        "reserva": true
+      }
+    ]
+  },
+  {
+    "_id": 5,
+    "nombre": "Tierra Criolla",
+    "menu": [
+      {
+        "nombre": "Locro de la casa",
+        "precio": 11900,
+        "descripcion": "Guiso tradicional de maíz, zapallo y legumbres.",
+        "categoria": "plato principal",
+        "observacion": "Disponible según temporada"
+      },
+      {
+        "nombre": "Empanadas de carne cortada a cuchillo",
+        "precio": 9800,
+        "descripcion": "Empanadas horneadas con carne, cebolla y especias.",
+        "categoria": "plato principal",
+        "observacion": "Porción de tres unidades"
+      },
+      {
+        "nombre": "Flan casero",
+        "precio": 5200,
+        "descripcion": "Flan de vainilla con dulce de leche.",
+        "categoria": "postre",
+        "observacion": "Preparación casera"
+      },
+      {
+        "nombre": "Brownie con helado",
+        "precio": 5900,
+        "descripcion": "Brownie de chocolate acompañado de helado.",
+        "categoria": "postre",
+        "observacion": "Servido frío y caliente"
+      },
+      {
+        "nombre": "Limonada de menta",
+        "precio": 3900,
+        "descripcion": "Limonada natural con menta fresca.",
+        "categoria": "bebida",
+        "observacion": "Sin alcohol"
+      },
+      {
+        "nombre": "Agua mineral",
+        "precio": 2500,
+        "descripcion": "Agua mineral con o sin gas.",
+        "categoria": "bebida",
+        "observacion": "Presentación individual"
+      },
+      {
+        "nombre": "Risotto de hongos",
+        "precio": 11900,
+        "descripcion": "Arroz cremoso con hongos de estación.",
+        "categoria": "vegetariana",
+        "observacion": "Sin carnes"
+      },
+      {
+        "nombre": "Ensalada de estación vegana",
+        "precio": 9800,
+        "descripcion": "Vegetales frescos, legumbres y semillas.",
+        "categoria": "vegana",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Pollo grillado con vegetales",
+        "precio": 13900,
+        "descripcion": "Pollo a la plancha con vegetales asados.",
+        "categoria": "sin TACC",
+        "observacion": "Consultar protocolo de manipulación"
+      }
+    ],
+    "informacion": {
+      "direccion": "Ugarte 1600, Olivos",
+      "telefono": "+54-114-7916505",
+      "horarios": {
+        "apertura": "12:00",
+        "cierre": "23:00"
+      },
+      "metodosDePago": [
+        "Efectivo",
+        "Tarjeta de débito",
+        "Tarjeta de crédito",
+        "Transferencia"
+      ]
+    },
+    "serviciosAdicionales": [
+      "pago con QR",
+      "opciones vegetarianas",
+      "estacionamiento"
+    ],
+    "promociones": [
+      {
+        "nombre": "Beneficio de mediodía",
+        "motivo": "Precio promocional en un menú de mediodía.",
+        "porcentaje": 10,
+        "fechaInicio": "2026-11-13",
+        "fechaFin": "2026-11-27"
+      },
+      {
+        "nombre": "Menú para compartir",
+        "motivo": "Descuento en una selección de platos para compartir.",
+        "porcentaje": 20,
+        "fechaInicio": "2026-11-22",
+        "fechaFin": "2026-11-28"
+      }
+    ],
+    "resenias": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "eventosEspeciales": [
+      {
+        "nombre": "Noches temáticas",
+        "descripcion": "Propuesta gastronómica con menú y ambientación especial.",
+        "fecha": "2026-11-02",
+        "horario": "18:00",
+        "reserva": false
+      }
+    ]
+  },
+  {
+    "_id": 6,
+    "nombre": "Wok del Puerto",
+    "menu": [
+      {
+        "nombre": "Wok de vegetales y pollo",
+        "precio": 13200,
+        "descripcion": "Salteado al wok con arroz y salsa de soja.",
+        "categoria": "plato principal",
+        "observacion": "Contiene soja"
+      },
+      {
+        "nombre": "Pad thai de langostinos",
+        "precio": 16900,
+        "descripcion": "Fideos de arroz salteados con langostinos y maní.",
+        "categoria": "plato principal",
+        "observacion": "Contiene maní"
+      },
+      {
+        "nombre": "Flan casero",
+        "precio": 5200,
+        "descripcion": "Flan de vainilla con dulce de leche.",
+        "categoria": "postre",
+        "observacion": "Preparación casera"
+      },
+      {
+        "nombre": "Brownie con helado",
+        "precio": 5900,
+        "descripcion": "Brownie de chocolate acompañado de helado.",
+        "categoria": "postre",
+        "observacion": "Servido frío y caliente"
+      },
+      {
+        "nombre": "Limonada de menta",
+        "precio": 3900,
+        "descripcion": "Limonada natural con menta fresca.",
+        "categoria": "bebida",
+        "observacion": "Sin alcohol"
+      },
+      {
+        "nombre": "Agua mineral",
+        "precio": 2500,
+        "descripcion": "Agua mineral con o sin gas.",
+        "categoria": "bebida",
+        "observacion": "Presentación individual"
+      },
+      {
+        "nombre": "Risotto de hongos",
+        "precio": 11900,
+        "descripcion": "Arroz cremoso con hongos de estación.",
+        "categoria": "vegetariana",
+        "observacion": "Sin carnes"
+      },
+      {
+        "nombre": "Ensalada de estación vegana",
+        "precio": 9800,
+        "descripcion": "Vegetales frescos, legumbres y semillas.",
+        "categoria": "vegana",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Pollo grillado con vegetales",
+        "precio": 13900,
+        "descripcion": "Pollo a la plancha con vegetales asados.",
+        "categoria": "sin TACC",
+        "observacion": "Consultar protocolo de manipulación"
+      }
+    ],
+    "informacion": {
+      "direccion": "Corrientes 700, La Lucila",
+      "telefono": "+54-114-7907606",
+      "horarios": {
+        "apertura": "13:00",
+        "cierre": "24:00"
+      },
+      "metodosDePago": [
+        "Efectivo",
+        "Tarjeta de débito",
+        "Tarjeta de crédito",
+        "Transferencia"
+      ]
+    },
+    "serviciosAdicionales": [
+      "opciones veganas",
+      "pago con tarjeta",
+      "pago con QR",
+      "opciones sin TACC",
+      "shows en vivo"
+    ],
+    "promociones": [
+      {
+        "nombre": "Promo de la casa",
+        "motivo": "Beneficio en platos seleccionados de la carta.",
+        "porcentaje": 10,
+        "fechaInicio": "2026-12-16",
+        "fechaFin": "2026-12-28"
+      },
+      {
+        "nombre": "Menú para compartir",
+        "motivo": "Descuento en una selección de platos para compartir.",
+        "porcentaje": 15,
+        "fechaInicio": "2026-12-25",
+        "fechaFin": "2026-12-28"
+      }
+    ],
+    "resenias": [
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+    ],
+    "eventosEspeciales": [
+      {
+        "nombre": "Música en vivo",
+        "descripcion": "Presentación musical en vivo durante el servicio.",
+        "fecha": "2026-12-09",
+        "horario": "18:00",
+        "reserva": true
+      }
+    ]
+  },
+  {
+    "_id": 7,
+    "nombre": "Bruma Café",
+    "menu": [
+      {
+        "nombre": "Tostón de palta y huevo",
+        "precio": 8900,
+        "descripcion": "Pan de masa madre con palta y huevo poché.",
+        "categoria": "plato principal",
+        "observacion": "Se prepara al momento"
+      },
+      {
+        "nombre": "Sándwich de pollo",
+        "precio": 9500,
+        "descripcion": "Pollo grillado, hojas verdes y aderezo suave.",
+        "categoria": "plato principal",
+        "observacion": "Acompañado con ensalada"
+      },
+      {
+        "nombre": "Flan casero",
+        "precio": 5200,
+        "descripcion": "Flan de vainilla con dulce de leche.",
+        "categoria": "postre",
+        "observacion": "Preparación casera"
+      },
+      {
+        "nombre": "Brownie con helado",
+        "precio": 5900,
+        "descripcion": "Brownie de chocolate acompañado de helado.",
+        "categoria": "postre",
+        "observacion": "Servido frío y caliente"
+      },
+      {
+        "nombre": "Limonada de menta",
+        "precio": 3900,
+        "descripcion": "Limonada natural con menta fresca.",
+        "categoria": "bebida",
+        "observacion": "Sin alcohol"
+      },
+      {
+        "nombre": "Agua mineral",
+        "precio": 2500,
+        "descripcion": "Agua mineral con o sin gas.",
+        "categoria": "bebida",
+        "observacion": "Presentación individual"
+      },
+      {
+        "nombre": "Risotto de hongos",
+        "precio": 11900,
+        "descripcion": "Arroz cremoso con hongos de estación.",
+        "categoria": "vegetariana",
+        "observacion": "Sin carnes"
+      },
+      {
+        "nombre": "Ensalada de estación vegana",
+        "precio": 9800,
+        "descripcion": "Vegetales frescos, legumbres y semillas.",
+        "categoria": "vegana",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Pollo grillado con vegetales",
+        "precio": 13900,
+        "descripcion": "Pollo a la plancha con vegetales asados.",
+        "categoria": "sin TACC",
+        "observacion": "Consultar protocolo de manipulación"
+      }
+    ],
+    "informacion": {
+      "direccion": "San Martín 1200, Vicente López",
+      "telefono": "+54-114-7898707",
+      "horarios": {
+        "apertura": "11:00",
+        "cierre": "22:00"
+      },
+      "metodosDePago": [
+        "Efectivo",
+        "Tarjeta de débito",
+        "Tarjeta de crédito",
+        "Transferencia"
+      ]
+    },
+    "serviciosAdicionales": [
+      "shows en vivo",
+      "espacio para eventos privados",
+      "pago con tarjeta",
+      "opciones vegetarianas"
+    ],
+    "promociones": [
+      {
+        "nombre": "Descuento entre semana",
+        "motivo": "Descuento especial válido de lunes a jueves.",
+        "porcentaje": 10,
+        "fechaInicio": "2026-11-19",
+        "fechaFin": "2026-11-28"
+      }
+    ],
+    "resenias": [
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70
+    ],
+    "eventosEspeciales": [
+      {
+        "nombre": "Música en vivo",
+        "descripcion": "Presentación musical en vivo durante el servicio.",
+        "fecha": "2026-11-16",
+        "horario": "18:00",
+        "reserva": false
+      }
+    ]
+  },
+  {
+    "_id": 8,
+    "nombre": "El Buen Pan",
+    "menu": [
+      {
+        "nombre": "Croque monsieur",
+        "precio": 9800,
+        "descripcion": "Pan artesanal con jamón, queso y bechamel.",
+        "categoria": "plato principal",
+        "observacion": "Servido caliente"
+      },
+      {
+        "nombre": "Tarta de estación",
+        "precio": 8200,
+        "descripcion": "Tarta casera con vegetales frescos de estación.",
+        "categoria": "plato principal",
+        "observacion": "Consultar variedad"
+      },
+      {
+        "nombre": "Flan casero",
+        "precio": 5200,
+        "descripcion": "Flan de vainilla con dulce de leche.",
+        "categoria": "postre",
+        "observacion": "Preparación casera"
+      },
+      {
+        "nombre": "Brownie con helado",
+        "precio": 5900,
+        "descripcion": "Brownie de chocolate acompañado de helado.",
+        "categoria": "postre",
+        "observacion": "Servido frío y caliente"
+      },
+      {
+        "nombre": "Limonada de menta",
+        "precio": 3900,
+        "descripcion": "Limonada natural con menta fresca.",
+        "categoria": "bebida",
+        "observacion": "Sin alcohol"
+      },
+      {
+        "nombre": "Agua mineral",
+        "precio": 2500,
+        "descripcion": "Agua mineral con o sin gas.",
+        "categoria": "bebida",
+        "observacion": "Presentación individual"
+      },
+      {
+        "nombre": "Risotto de hongos",
+        "precio": 11900,
+        "descripcion": "Arroz cremoso con hongos de estación.",
+        "categoria": "vegetariana",
+        "observacion": "Sin carnes"
+      },
+      {
+        "nombre": "Ensalada de estación vegana",
+        "precio": 9800,
+        "descripcion": "Vegetales frescos, legumbres y semillas.",
+        "categoria": "vegana",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Pollo grillado con vegetales",
+        "precio": 13900,
+        "descripcion": "Pollo a la plancha con vegetales asados.",
+        "categoria": "sin TACC",
+        "observacion": "Consultar protocolo de manipulación"
+      }
+    ],
+    "informacion": {
+      "direccion": "Italia 800, Martínez",
+      "telefono": "+54-114-7889808",
+      "horarios": {
+        "apertura": "12:00",
+        "cierre": "23:00"
+      },
+      "metodosDePago": [
+        "Efectivo",
+        "Tarjeta de débito",
+        "Tarjeta de crédito",
+        "Transferencia"
+      ]
+    },
+    "serviciosAdicionales": [
+      "catering",
+      "opciones sin TACC",
+      "opciones veganas"
+    ],
+    "promociones": [
+      {
+        "nombre": "Descuento entre semana",
+        "motivo": "Descuento especial válido de lunes a jueves.",
+        "porcentaje": 15,
+        "fechaInicio": "2026-12-22",
+        "fechaFin": "2026-12-28"
+      },
+      {
+        "nombre": "Promo de la casa",
+        "motivo": "Beneficio en platos seleccionados de la carta.",
+        "porcentaje": 10,
+        "fechaInicio": "2026-12-06",
+        "fechaFin": "2026-12-20"
+      }
+    ],
+    "resenias": [
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "eventosEspeciales": [
+      {
+        "nombre": "Música en vivo",
+        "descripcion": "Presentación musical en vivo durante el servicio.",
+        "fecha": "2026-12-23",
+        "horario": "18:00",
+        "reserva": true
+      },
+      {
+        "nombre": "Noches temáticas",
+        "descripcion": "Propuesta gastronómica con menú y ambientación especial.",
+        "fecha": "2026-12-07",
+        "horario": "19:00",
+        "reserva": false
+      }
+    ]
+  },
+  {
+    "_id": 9,
+    "nombre": "Casa Mexa",
+    "menu": [
+      {
+        "nombre": "Tacos de carne",
+        "precio": 12800,
+        "descripcion": "Tortillas de maíz con carne, pico de gallo y lima.",
+        "categoria": "plato principal",
+        "observacion": "Porción de tres unidades"
+      },
+      {
+        "nombre": "Burrito de porotos",
+        "precio": 11200,
+        "descripcion": "Tortilla rellena de arroz, porotos y vegetales.",
+        "categoria": "plato principal",
+        "observacion": "Opción sin carne"
+      },
+      {
+        "nombre": "Flan casero",
+        "precio": 5200,
+        "descripcion": "Flan de vainilla con dulce de leche.",
+        "categoria": "postre",
+        "observacion": "Preparación casera"
+      },
+      {
+        "nombre": "Brownie con helado",
+        "precio": 5900,
+        "descripcion": "Brownie de chocolate acompañado de helado.",
+        "categoria": "postre",
+        "observacion": "Servido frío y caliente"
+      },
+      {
+        "nombre": "Limonada de menta",
+        "precio": 3900,
+        "descripcion": "Limonada natural con menta fresca.",
+        "categoria": "bebida",
+        "observacion": "Sin alcohol"
+      },
+      {
+        "nombre": "Agua mineral",
+        "precio": 2500,
+        "descripcion": "Agua mineral con o sin gas.",
+        "categoria": "bebida",
+        "observacion": "Presentación individual"
+      },
+      {
+        "nombre": "Risotto de hongos",
+        "precio": 11900,
+        "descripcion": "Arroz cremoso con hongos de estación.",
+        "categoria": "vegetariana",
+        "observacion": "Sin carnes"
+      },
+      {
+        "nombre": "Ensalada de estación vegana",
+        "precio": 9800,
+        "descripcion": "Vegetales frescos, legumbres y semillas.",
+        "categoria": "vegana",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Pollo grillado con vegetales",
+        "precio": 13900,
+        "descripcion": "Pollo a la plancha con vegetales asados.",
+        "categoria": "sin TACC",
+        "observacion": "Consultar protocolo de manipulación"
+      }
+    ],
+    "informacion": {
+      "direccion": "R. Gutiérrez 1300, Olivos",
+      "telefono": "+54-114-7871909",
+      "horarios": {
+        "apertura": "13:00",
+        "cierre": "24:00"
+      },
+      "metodosDePago": [
+        "Efectivo",
+        "Tarjeta de débito",
+        "Tarjeta de crédito",
+        "Transferencia"
+      ]
+    },
+    "serviciosAdicionales": [
+      "shows en vivo",
+      "opciones vegetarianas",
+      "opciones sin TACC"
+    ],
+    "promociones": [
+      {
+        "nombre": "Beneficio para grupos",
+        "motivo": "Promoción para mesas de cuatro personas o más.",
+        "porcentaje": 10,
+        "fechaInicio": "2026-11-25",
+        "fechaFin": "2026-11-28"
+      },
+      {
+        "nombre": "Día de la casa",
+        "motivo": "Descuento especial en una selección rotativa del menú.",
+        "porcentaje": 20,
+        "fechaInicio": "2026-11-09",
+        "fechaFin": "2026-11-23"
+      }
+    ],
+    "resenias": [
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    "eventosEspeciales": [
+      {
+        "nombre": "Happy hour",
+        "descripcion": "Promociones especiales en bebidas y opciones seleccionadas.",
+        "fecha": "2026-11-03",
+        "horario": "18:00",
+        "reserva": false
+      },
+      {
+        "nombre": "Noches temáticas",
+        "descripcion": "Propuesta gastronómica con menú y ambientación especial.",
+        "fecha": "2026-11-14",
+        "horario": "19:00",
+        "reserva": true
+      }
+    ]
+  },
+  {
+    "_id": 10,
+    "nombre": "Rincón Peruano",
+    "menu": [
+      {
+        "nombre": "Lomo saltado",
+        "precio": 15800,
+        "descripcion": "Lomo salteado con cebolla, tomate y papas.",
+        "categoria": "plato principal",
+        "observacion": "Acompañado con arroz"
+      },
+      {
+        "nombre": "Ceviche clásico",
+        "precio": 17400,
+        "descripcion": "Pescado marinado en lima con cebolla morada y cilantro.",
+        "categoria": "plato principal",
+        "observacion": "Preparación fresca"
+      },
+      {
+        "nombre": "Flan casero",
+        "precio": 5200,
+        "descripcion": "Flan de vainilla con dulce de leche.",
+        "categoria": "postre",
+        "observacion": "Preparación casera"
+      },
+      {
+        "nombre": "Brownie con helado",
+        "precio": 5900,
+        "descripcion": "Brownie de chocolate acompañado de helado.",
+        "categoria": "postre",
+        "observacion": "Servido frío y caliente"
+      },
+      {
+        "nombre": "Limonada de menta",
+        "precio": 3900,
+        "descripcion": "Limonada natural con menta fresca.",
+        "categoria": "bebida",
+        "observacion": "Sin alcohol"
+      },
+      {
+        "nombre": "Agua mineral",
+        "precio": 2500,
+        "descripcion": "Agua mineral con o sin gas.",
+        "categoria": "bebida",
+        "observacion": "Presentación individual"
+      },
+      {
+        "nombre": "Risotto de hongos",
+        "precio": 11900,
+        "descripcion": "Arroz cremoso con hongos de estación.",
+        "categoria": "vegetariana",
+        "observacion": "Sin carnes"
+      },
+      {
+        "nombre": "Ensalada de estación vegana",
+        "precio": 9800,
+        "descripcion": "Vegetales frescos, legumbres y semillas.",
+        "categoria": "vegana",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Pollo grillado con vegetales",
+        "precio": 13900,
+        "descripcion": "Pollo a la plancha con vegetales asados.",
+        "categoria": "sin TACC",
+        "observacion": "Consultar protocolo de manipulación"
+      }
+    ],
+    "informacion": {
+      "direccion": "Av. Santa Fe 2100, Martínez",
+      "telefono": "+54-114-7862010",
+      "horarios": {
+        "apertura": "11:00",
+        "cierre": "22:00"
+      },
+      "metodosDePago": [
+        "Efectivo",
+        "Tarjeta de débito",
+        "Tarjeta de crédito",
+        "Transferencia"
+      ]
+    },
+    "serviciosAdicionales": [
+      "catering",
+      "opciones vegetarianas",
+      "opciones veganas",
+      "shows en vivo",
+      "espacio para eventos privados"
+    ],
+    "promociones": [
+      {
+        "nombre": "Beneficio de mediodía",
+        "motivo": "Precio promocional en un menú de mediodía.",
+        "porcentaje": 15,
+        "fechaInicio": "2026-12-03",
+        "fechaFin": "2026-12-17"
+      }
+    ],
+    "resenias": [
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "eventosEspeciales": [
+      {
+        "nombre": "Noches temáticas",
+        "descripcion": "Propuesta gastronómica con menú y ambientación especial.",
+        "fecha": "2026-12-10",
+        "horario": "18:00",
+        "reserva": true
+      }
+    ]
+  },
+  {
+    "_id": 11,
+    "nombre": "Fuego & Humo",
+    "menu": [
+      {
+        "nombre": "Ojo de bife con papas rústicas",
+        "precio": 18500,
+        "descripcion": "Corte grillado acompañado de papas al romero.",
+        "categoria": "plato principal",
+        "observacion": "Punto de cocción a elección"
+      },
+      {
+        "nombre": "Milanesa napolitana",
+        "precio": 14200,
+        "descripcion": "Milanesa cubierta con salsa de tomate y mozzarella.",
+        "categoria": "plato principal",
+        "observacion": "Incluye guarnición"
+      },
+      {
+        "nombre": "Flan casero",
+        "precio": 5200,
+        "descripcion": "Flan de vainilla con dulce de leche.",
+        "categoria": "postre",
+        "observacion": "Preparación casera"
+      },
+      {
+        "nombre": "Brownie con helado",
+        "precio": 5900,
+        "descripcion": "Brownie de chocolate acompañado de helado.",
+        "categoria": "postre",
+        "observacion": "Servido frío y caliente"
+      },
+      {
+        "nombre": "Limonada de menta",
+        "precio": 3900,
+        "descripcion": "Limonada natural con menta fresca.",
+        "categoria": "bebida",
+        "observacion": "Sin alcohol"
+      },
+      {
+        "nombre": "Agua mineral",
+        "precio": 2500,
+        "descripcion": "Agua mineral con o sin gas.",
+        "categoria": "bebida",
+        "observacion": "Presentación individual"
+      },
+      {
+        "nombre": "Risotto de hongos",
+        "precio": 11900,
+        "descripcion": "Arroz cremoso con hongos de estación.",
+        "categoria": "vegetariana",
+        "observacion": "Sin carnes"
+      },
+      {
+        "nombre": "Ensalada de estación vegana",
+        "precio": 9800,
+        "descripcion": "Vegetales frescos, legumbres y semillas.",
+        "categoria": "vegana",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Pollo grillado con vegetales",
+        "precio": 13900,
+        "descripcion": "Pollo a la plancha con vegetales asados.",
+        "categoria": "sin TACC",
+        "observacion": "Consultar protocolo de manipulación"
+      }
+    ],
+    "informacion": {
+      "direccion": "D. F. Sarmiento 500, Florida",
+      "telefono": "+54-114-7853111",
+      "horarios": {
+        "apertura": "12:00",
+        "cierre": "23:00"
+      },
+      "metodosDePago": [
+        "Efectivo",
+        "Tarjeta de débito",
+        "Tarjeta de crédito",
+        "Transferencia"
+      ]
+    },
+    "serviciosAdicionales": [
+      "opciones vegetarianas",
+      "pago con QR",
+      "espacio para eventos privados"
+    ],
+    "promociones": [
+      {
+        "nombre": "Descuento entre semana",
+        "motivo": "Descuento especial válido de lunes a jueves.",
+        "porcentaje": 10,
+        "fechaInicio": "2026-11-06",
+        "fechaFin": "2026-11-20"
+      },
+      {
+        "nombre": "Combo especial",
+        "motivo": "Precio promocional al combinar plato y bebida.",
+        "porcentaje": 25,
+        "fechaInicio": "2026-11-15",
+        "fechaFin": "2026-11-28"
+      }
+    ],
+    "resenias": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110
+    ],
+    "eventosEspeciales": [
+      {
+        "nombre": "Degustaciones",
+        "descripcion": "Degustación guiada de una selección de platos y bebidas de la casa.",
+        "fecha": "2026-11-17",
+        "horario": "18:00",
+        "reserva": false
+      },
+      {
+        "nombre": "Noches temáticas",
+        "descripcion": "Propuesta gastronómica con menú y ambientación especial.",
+        "fecha": "2026-11-01",
+        "horario": "19:00",
+        "reserva": true
+      }
+    ]
+  },
+  {
+    "_id": 12,
+    "nombre": "Sazón del Sur",
+    "menu": [
+      {
+        "nombre": "Cordero braseado",
+        "precio": 18900,
+        "descripcion": "Cordero cocido lentamente con papas y hierbas.",
+        "categoria": "plato principal",
+        "observacion": "Cocción lenta"
+      },
+      {
+        "nombre": "Trucha grillada",
+        "precio": 17600,
+        "descripcion": "Trucha con manteca de hierbas y vegetales.",
+        "categoria": "plato principal",
+        "observacion": "Consultar disponibilidad"
+      },
+      {
+        "nombre": "Flan casero",
+        "precio": 5200,
+        "descripcion": "Flan de vainilla con dulce de leche.",
+        "categoria": "postre",
+        "observacion": "Preparación casera"
+      },
+      {
+        "nombre": "Brownie con helado",
+        "precio": 5900,
+        "descripcion": "Brownie de chocolate acompañado de helado.",
+        "categoria": "postre",
+        "observacion": "Servido frío y caliente"
+      },
+      {
+        "nombre": "Limonada de menta",
+        "precio": 3900,
+        "descripcion": "Limonada natural con menta fresca.",
+        "categoria": "bebida",
+        "observacion": "Sin alcohol"
+      },
+      {
+        "nombre": "Agua mineral",
+        "precio": 2500,
+        "descripcion": "Agua mineral con o sin gas.",
+        "categoria": "bebida",
+        "observacion": "Presentación individual"
+      },
+      {
+        "nombre": "Risotto de hongos",
+        "precio": 11900,
+        "descripcion": "Arroz cremoso con hongos de estación.",
+        "categoria": "vegetariana",
+        "observacion": "Sin carnes"
+      },
+      {
+        "nombre": "Ensalada de estación vegana",
+        "precio": 9800,
+        "descripcion": "Vegetales frescos, legumbres y semillas.",
+        "categoria": "vegana",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Pollo grillado con vegetales",
+        "precio": 13900,
+        "descripcion": "Pollo a la plancha con vegetales asados.",
+        "categoria": "sin TACC",
+        "observacion": "Consultar protocolo de manipulación"
+      }
+    ],
+    "informacion": {
+      "direccion": "Av. Maipú 900, La Lucila",
+      "telefono": "+54-114-7844212",
+      "horarios": {
+        "apertura": "13:00",
+        "cierre": "24:00"
+      },
+      "metodosDePago": [
+        "Efectivo",
+        "Tarjeta de débito",
+        "Tarjeta de crédito",
+        "Transferencia"
+      ]
+    },
+    "serviciosAdicionales": [
+      "pago con tarjeta",
+      "shows en vivo",
+      "estacionamiento",
+      "espacio para eventos privados"
+    ],
+    "promociones": [
+      {
+        "nombre": "Beneficio para grupos",
+        "motivo": "Promoción para mesas de cuatro personas o más.",
+        "porcentaje": 20,
+        "fechaInicio": "2026-12-09",
+        "fechaFin": "2026-12-23"
+      },
+      {
+        "nombre": "Beneficio de mediodía",
+        "motivo": "Precio promocional en un menú de mediodía.",
+        "porcentaje": 10,
+        "fechaInicio": "2026-12-18",
+        "fechaFin": "2026-12-28"
+      }
+    ],
+    "resenias": [
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120
+    ],
+    "eventosEspeciales": [
+      {
+        "nombre": "Clases de cocina",
+        "descripcion": "Clase práctica para aprender técnicas y preparar recetas.",
+        "fecha": "2026-12-24",
+        "horario": "18:00",
+        "reserva": true
+      },
+      {
+        "nombre": "Degustaciones",
+        "descripcion": "Degustación guiada de una selección de platos y bebidas de la casa.",
+        "fecha": "2026-12-08",
+        "horario": "19:00",
+        "reserva": false
+      }
+    ]
+  },
+  {
+    "_id": 13,
+    "nombre": "Marea Alta",
+    "menu": [
+      {
+        "nombre": "Paella de mariscos",
+        "precio": 19500,
+        "descripcion": "Arroz azafranado con mariscos y vegetales.",
+        "categoria": "plato principal",
+        "observacion": "Tiempo de preparación aproximado: 25 minutos"
+      },
+      {
+        "nombre": "Rabas crocantes",
+        "precio": 14300,
+        "descripcion": "Anillos de calamar rebozados con salsa cítrica.",
+        "categoria": "plato principal",
+        "observacion": "Para compartir"
+      },
+      {
+        "nombre": "Flan casero",
+        "precio": 5200,
+        "descripcion": "Flan de vainilla con dulce de leche.",
+        "categoria": "postre",
+        "observacion": "Preparación casera"
+      },
+      {
+        "nombre": "Brownie con helado",
+        "precio": 5900,
+        "descripcion": "Brownie de chocolate acompañado de helado.",
+        "categoria": "postre",
+        "observacion": "Servido frío y caliente"
+      },
+      {
+        "nombre": "Limonada de menta",
+        "precio": 3900,
+        "descripcion": "Limonada natural con menta fresca.",
+        "categoria": "bebida",
+        "observacion": "Sin alcohol"
+      },
+      {
+        "nombre": "Agua mineral",
+        "precio": 2500,
+        "descripcion": "Agua mineral con o sin gas.",
+        "categoria": "bebida",
+        "observacion": "Presentación individual"
+      },
+      {
+        "nombre": "Risotto de hongos",
+        "precio": 11900,
+        "descripcion": "Arroz cremoso con hongos de estación.",
+        "categoria": "vegetariana",
+        "observacion": "Sin carnes"
+      },
+      {
+        "nombre": "Ensalada de estación vegana",
+        "precio": 9800,
+        "descripcion": "Vegetales frescos, legumbres y semillas.",
+        "categoria": "vegana",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Pollo grillado con vegetales",
+        "precio": 13900,
+        "descripcion": "Pollo a la plancha con vegetales asados.",
+        "categoria": "sin TACC",
+        "observacion": "Consultar protocolo de manipulación"
+      }
+    ],
+    "informacion": {
+      "direccion": "Juan Díaz de Solís 1800, San Isidro",
+      "telefono": "+54-114-7835313",
+      "horarios": {
+        "apertura": "11:00",
+        "cierre": "22:00"
+      },
+      "metodosDePago": [
+        "Efectivo",
+        "Tarjeta de débito",
+        "Tarjeta de crédito",
+        "Transferencia"
+      ]
+    },
+    "serviciosAdicionales": [
+      "opciones vegetarianas",
+      "espacio para eventos privados",
+      "pago con QR"
+    ],
+    "promociones": [
+      {
+        "nombre": "Menú para compartir",
+        "motivo": "Descuento en una selección de platos para compartir.",
+        "porcentaje": 25,
+        "fechaInicio": "2026-11-12",
+        "fechaFin": "2026-11-26"
+      },
+      {
+        "nombre": "Descuento entre semana",
+        "motivo": "Descuento especial válido de lunes a jueves.",
+        "porcentaje": 25,
+        "fechaInicio": "2026-11-21",
+        "fechaFin": "2026-11-28"
+      }
+    ],
+    "resenias": [
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130
+    ],
+    "eventosEspeciales": [
+      {
+        "nombre": "Happy hour",
+        "descripcion": "Promociones especiales en bebidas y opciones seleccionadas.",
+        "fecha": "2026-11-04",
+        "horario": "18:00",
+        "reserva": false
+      }
+    ]
+  },
+  {
+    "_id": 14,
+    "nombre": "Bistró del Parque",
+    "menu": [
+      {
+        "nombre": "Quiche lorraine",
+        "precio": 12800,
+        "descripcion": "Tarta salada de panceta, queso y crema.",
+        "categoria": "plato principal",
+        "observacion": "Receta tradicional"
+      },
+      {
+        "nombre": "Boeuf bourguignon",
+        "precio": 18500,
+        "descripcion": "Carne braseada lentamente con vegetales.",
+        "categoria": "plato principal",
+        "observacion": "Servido con puré"
+      },
+      {
+        "nombre": "Flan casero",
+        "precio": 5200,
+        "descripcion": "Flan de vainilla con dulce de leche.",
+        "categoria": "postre",
+        "observacion": "Preparación casera"
+      },
+      {
+        "nombre": "Brownie con helado",
+        "precio": 5900,
+        "descripcion": "Brownie de chocolate acompañado de helado.",
+        "categoria": "postre",
+        "observacion": "Servido frío y caliente"
+      },
+      {
+        "nombre": "Limonada de menta",
+        "precio": 3900,
+        "descripcion": "Limonada natural con menta fresca.",
+        "categoria": "bebida",
+        "observacion": "Sin alcohol"
+      },
+      {
+        "nombre": "Agua mineral",
+        "precio": 2500,
+        "descripcion": "Agua mineral con o sin gas.",
+        "categoria": "bebida",
+        "observacion": "Presentación individual"
+      },
+      {
+        "nombre": "Risotto de hongos",
+        "precio": 11900,
+        "descripcion": "Arroz cremoso con hongos de estación.",
+        "categoria": "vegetariana",
+        "observacion": "Sin carnes"
+      },
+      {
+        "nombre": "Ensalada de estación vegana",
+        "precio": 9800,
+        "descripcion": "Vegetales frescos, legumbres y semillas.",
+        "categoria": "vegana",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Pollo grillado con vegetales",
+        "precio": 13900,
+        "descripcion": "Pollo a la plancha con vegetales asados.",
+        "categoria": "sin TACC",
+        "observacion": "Consultar protocolo de manipulación"
+      }
+    ],
+    "informacion": {
+      "direccion": "Laprida 1400, Vicente López",
+      "telefono": "+54-114-7826414",
+      "horarios": {
+        "apertura": "12:00",
+        "cierre": "23:00"
+      },
+      "metodosDePago": [
+        "Efectivo",
+        "Tarjeta de débito",
+        "Tarjeta de crédito",
+        "Transferencia"
+      ]
+    },
+    "serviciosAdicionales": [
+      "shows en vivo",
+      "opciones veganas",
+      "espacio para eventos privados",
+      "opciones vegetarianas",
+      "pago con QR",
+      "estacionamiento"
+    ],
+    "promociones": [
+      {
+        "nombre": "Día de la casa",
+        "motivo": "Descuento especial en una selección rotativa del menú.",
+        "porcentaje": 25,
+        "fechaInicio": "2026-12-15",
+        "fechaFin": "2026-12-28"
+      },
+      {
+        "nombre": "Promo de la casa",
+        "motivo": "Beneficio en platos seleccionados de la carta.",
+        "porcentaje": 25,
+        "fechaInicio": "2026-12-24",
+        "fechaFin": "2026-12-28"
+      }
+    ],
+    "resenias": [
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140
+    ],
+    "eventosEspeciales": [
+      {
+        "nombre": "Música en vivo",
+        "descripcion": "Presentación musical en vivo durante el servicio.",
+        "fecha": "2026-12-11",
+        "horario": "18:00",
+        "reserva": true
+      }
+    ]
+  },
+  {
+    "_id": 15,
+    "nombre": "La Huerta Urbana",
+    "menu": [
+      {
+        "nombre": "Bowl de quinoa",
+        "precio": 11900,
+        "descripcion": "Quinoa, vegetales asados, hojas verdes y semillas.",
+        "categoria": "plato principal",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Lasagna de berenjenas",
+        "precio": 12500,
+        "descripcion": "Capas de berenjena, tomate y queso gratinado.",
+        "categoria": "plato principal",
+        "observacion": "Opción vegetariana"
+      },
+      {
+        "nombre": "Flan casero",
+        "precio": 5200,
+        "descripcion": "Flan de vainilla con dulce de leche.",
+        "categoria": "postre",
+        "observacion": "Preparación casera"
+      },
+      {
+        "nombre": "Brownie con helado",
+        "precio": 5900,
+        "descripcion": "Brownie de chocolate acompañado de helado.",
+        "categoria": "postre",
+        "observacion": "Servido frío y caliente"
+      },
+      {
+        "nombre": "Limonada de menta",
+        "precio": 3900,
+        "descripcion": "Limonada natural con menta fresca.",
+        "categoria": "bebida",
+        "observacion": "Sin alcohol"
+      },
+      {
+        "nombre": "Agua mineral",
+        "precio": 2500,
+        "descripcion": "Agua mineral con o sin gas.",
+        "categoria": "bebida",
+        "observacion": "Presentación individual"
+      },
+      {
+        "nombre": "Risotto de hongos",
+        "precio": 11900,
+        "descripcion": "Arroz cremoso con hongos de estación.",
+        "categoria": "vegetariana",
+        "observacion": "Sin carnes"
+      },
+      {
+        "nombre": "Ensalada de estación vegana",
+        "precio": 9800,
+        "descripcion": "Vegetales frescos, legumbres y semillas.",
+        "categoria": "vegana",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Pollo grillado con vegetales",
+        "precio": 13900,
+        "descripcion": "Pollo a la plancha con vegetales asados.",
+        "categoria": "sin TACC",
+        "observacion": "Consultar protocolo de manipulación"
+      }
+    ],
+    "informacion": {
+      "direccion": "Av. Paraná 600, Martínez",
+      "telefono": "+54-114-7817515",
+      "horarios": {
+        "apertura": "13:00",
+        "cierre": "24:00"
+      },
+      "metodosDePago": [
+        "Efectivo",
+        "Tarjeta de débito",
+        "Tarjeta de crédito",
+        "Transferencia"
+      ]
+    },
+    "serviciosAdicionales": [
+      "estacionamiento",
+      "opciones sin TACC",
+      "pago con tarjeta",
+      "shows en vivo"
+    ],
+    "promociones": [
+      {
+        "nombre": "Menú para compartir",
+        "motivo": "Descuento en una selección de platos para compartir.",
+        "porcentaje": 20,
+        "fechaInicio": "2026-11-18",
+        "fechaFin": "2026-11-28"
+      }
+    ],
+    "resenias": [
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150
+    ],
+    "eventosEspeciales": [
+      {
+        "nombre": "Clases de cocina",
+        "descripcion": "Clase práctica para aprender técnicas y preparar recetas.",
+        "fecha": "2026-11-18",
+        "horario": "18:00",
+        "reserva": false
+      }
+    ]
+  },
+  {
+    "_id": 16,
+    "nombre": "Taco Norte",
+    "menu": [
+      {
+        "nombre": "Tacos de carne",
+        "precio": 12800,
+        "descripcion": "Tortillas de maíz con carne, pico de gallo y lima.",
+        "categoria": "plato principal",
+        "observacion": "Porción de tres unidades"
+      },
+      {
+        "nombre": "Burrito de porotos",
+        "precio": 11200,
+        "descripcion": "Tortilla rellena de arroz, porotos y vegetales.",
+        "categoria": "plato principal",
+        "observacion": "Opción sin carne"
+      },
+      {
+        "nombre": "Flan casero",
+        "precio": 5200,
+        "descripcion": "Flan de vainilla con dulce de leche.",
+        "categoria": "postre",
+        "observacion": "Preparación casera"
+      },
+      {
+        "nombre": "Brownie con helado",
+        "precio": 5900,
+        "descripcion": "Brownie de chocolate acompañado de helado.",
+        "categoria": "postre",
+        "observacion": "Servido frío y caliente"
+      },
+      {
+        "nombre": "Limonada de menta",
+        "precio": 3900,
+        "descripcion": "Limonada natural con menta fresca.",
+        "categoria": "bebida",
+        "observacion": "Sin alcohol"
+      },
+      {
+        "nombre": "Agua mineral",
+        "precio": 2500,
+        "descripcion": "Agua mineral con o sin gas.",
+        "categoria": "bebida",
+        "observacion": "Presentación individual"
+      },
+      {
+        "nombre": "Risotto de hongos",
+        "precio": 11900,
+        "descripcion": "Arroz cremoso con hongos de estación.",
+        "categoria": "vegetariana",
+        "observacion": "Sin carnes"
+      },
+      {
+        "nombre": "Ensalada de estación vegana",
+        "precio": 9800,
+        "descripcion": "Vegetales frescos, legumbres y semillas.",
+        "categoria": "vegana",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Pollo grillado con vegetales",
+        "precio": 13900,
+        "descripcion": "Pollo a la plancha con vegetales asados.",
+        "categoria": "sin TACC",
+        "observacion": "Consultar protocolo de manipulación"
+      }
+    ],
+    "informacion": {
+      "direccion": "Av. Mitre 1700, Florida",
+      "telefono": "+54-114-7808616",
+      "horarios": {
+        "apertura": "11:00",
+        "cierre": "22:00"
+      },
+      "metodosDePago": [
+        "Efectivo",
+        "Tarjeta de débito",
+        "Tarjeta de crédito",
+        "Transferencia"
+      ]
+    },
+    "serviciosAdicionales": [
+      "catering",
+      "espacio para eventos privados",
+      "estacionamiento",
+      "opciones vegetarianas",
+      "shows en vivo"
+    ],
+    "promociones": [
+      {
+        "nombre": "Promo de la casa",
+        "motivo": "Beneficio en platos seleccionados de la carta.",
+        "porcentaje": 10,
+        "fechaInicio": "2026-12-21",
+        "fechaFin": "2026-12-28"
+      },
+      {
+        "nombre": "Combo especial",
+        "motivo": "Precio promocional al combinar plato y bebida.",
+        "porcentaje": 25,
+        "fechaInicio": "2026-12-05",
+        "fechaFin": "2026-12-19"
+      }
+    ],
+    "resenias": [
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160
+    ],
+    "eventosEspeciales": [
+      {
+        "nombre": "Música en vivo",
+        "descripcion": "Presentación musical en vivo durante el servicio.",
+        "fecha": "2026-12-25",
+        "horario": "18:00",
+        "reserva": true
+      },
+      {
+        "nombre": "Clases de cocina",
+        "descripcion": "Clase práctica para aprender técnicas y preparar recetas.",
+        "fecha": "2026-12-09",
+        "horario": "19:00",
+        "reserva": false
+      }
+    ]
+  },
+  {
+    "_id": 17,
+    "nombre": "Umami Cocina",
+    "menu": [
+      {
+        "nombre": "Salmón teriyaki",
+        "precio": 18900,
+        "descripcion": "Salmón glaseado con teriyaki y arroz jazmín.",
+        "categoria": "plato principal",
+        "observacion": "Contiene soja"
+      },
+      {
+        "nombre": "Bao de cerdo",
+        "precio": 13900,
+        "descripcion": "Pan al vapor relleno de cerdo braseado y encurtidos.",
+        "categoria": "plato principal",
+        "observacion": "Porción de dos unidades"
+      },
+      {
+        "nombre": "Flan casero",
+        "precio": 5200,
+        "descripcion": "Flan de vainilla con dulce de leche.",
+        "categoria": "postre",
+        "observacion": "Preparación casera"
+      },
+      {
+        "nombre": "Brownie con helado",
+        "precio": 5900,
+        "descripcion": "Brownie de chocolate acompañado de helado.",
+        "categoria": "postre",
+        "observacion": "Servido frío y caliente"
+      },
+      {
+        "nombre": "Limonada de menta",
+        "precio": 3900,
+        "descripcion": "Limonada natural con menta fresca.",
+        "categoria": "bebida",
+        "observacion": "Sin alcohol"
+      },
+      {
+        "nombre": "Agua mineral",
+        "precio": 2500,
+        "descripcion": "Agua mineral con o sin gas.",
+        "categoria": "bebida",
+        "observacion": "Presentación individual"
+      },
+      {
+        "nombre": "Risotto de hongos",
+        "precio": 11900,
+        "descripcion": "Arroz cremoso con hongos de estación.",
+        "categoria": "vegetariana",
+        "observacion": "Sin carnes"
+      },
+      {
+        "nombre": "Ensalada de estación vegana",
+        "precio": 9800,
+        "descripcion": "Vegetales frescos, legumbres y semillas.",
+        "categoria": "vegana",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Pollo grillado con vegetales",
+        "precio": 13900,
+        "descripcion": "Pollo a la plancha con vegetales asados.",
+        "categoria": "sin TACC",
+        "observacion": "Consultar protocolo de manipulación"
+      }
+    ],
+    "informacion": {
+      "direccion": "Rawson 900, Acassuso",
+      "telefono": "+54-114-7799717",
+      "horarios": {
+        "apertura": "12:00",
+        "cierre": "23:00"
+      },
+      "metodosDePago": [
+        "Efectivo",
+        "Tarjeta de débito",
+        "Tarjeta de crédito",
+        "Transferencia"
+      ]
+    },
+    "serviciosAdicionales": [
+      "espacio para eventos privados",
+      "shows en vivo",
+      "estacionamiento",
+      "catering",
+      "pago con QR"
+    ],
+    "promociones": [
+      {
+        "nombre": "Descuento entre semana",
+        "motivo": "Descuento especial válido de lunes a jueves.",
+        "porcentaje": 25,
+        "fechaInicio": "2026-11-24",
+        "fechaFin": "2026-11-28"
+      }
+    ],
+    "resenias": [
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170
+    ],
+    "eventosEspeciales": [
+      {
+        "nombre": "Noches temáticas",
+        "descripcion": "Propuesta gastronómica con menú y ambientación especial.",
+        "fecha": "2026-11-05",
+        "horario": "18:00",
+        "reserva": false
+      }
+    ]
+  },
+  {
+    "_id": 18,
+    "nombre": "Donatella",
+    "menu": [
+      {
+        "nombre": "Ravioles de ricota",
+        "precio": 12500,
+        "descripcion": "Pasta casera rellena con ricota y espinaca.",
+        "categoria": "plato principal",
+        "observacion": "Salsa a elección"
+      },
+      {
+        "nombre": "Pizza margarita",
+        "precio": 11800,
+        "descripcion": "Masa de fermentación lenta, tomate, mozzarella y albahaca.",
+        "categoria": "plato principal",
+        "observacion": "Horneada a la piedra"
+      },
+      {
+        "nombre": "Flan casero",
+        "precio": 5200,
+        "descripcion": "Flan de vainilla con dulce de leche.",
+        "categoria": "postre",
+        "observacion": "Preparación casera"
+      },
+      {
+        "nombre": "Brownie con helado",
+        "precio": 5900,
+        "descripcion": "Brownie de chocolate acompañado de helado.",
+        "categoria": "postre",
+        "observacion": "Servido frío y caliente"
+      },
+      {
+        "nombre": "Limonada de menta",
+        "precio": 3900,
+        "descripcion": "Limonada natural con menta fresca.",
+        "categoria": "bebida",
+        "observacion": "Sin alcohol"
+      },
+      {
+        "nombre": "Agua mineral",
+        "precio": 2500,
+        "descripcion": "Agua mineral con o sin gas.",
+        "categoria": "bebida",
+        "observacion": "Presentación individual"
+      },
+      {
+        "nombre": "Risotto de hongos",
+        "precio": 11900,
+        "descripcion": "Arroz cremoso con hongos de estación.",
+        "categoria": "vegetariana",
+        "observacion": "Sin carnes"
+      },
+      {
+        "nombre": "Ensalada de estación vegana",
+        "precio": 9800,
+        "descripcion": "Vegetales frescos, legumbres y semillas.",
+        "categoria": "vegana",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Pollo grillado con vegetales",
+        "precio": 13900,
+        "descripcion": "Pollo a la plancha con vegetales asados.",
+        "categoria": "sin TACC",
+        "observacion": "Consultar protocolo de manipulación"
+      }
+    ],
+    "informacion": {
+      "direccion": "Av. del Libertador 1500, Vicente López",
+      "telefono": "+54-114-7781818",
+      "horarios": {
+        "apertura": "13:00",
+        "cierre": "24:00"
+      },
+      "metodosDePago": [
+        "Efectivo",
+        "Tarjeta de débito",
+        "Tarjeta de crédito",
+        "Transferencia"
+      ]
+    },
+    "serviciosAdicionales": [
+      "estacionamiento",
+      "pago con tarjeta",
+      "catering"
+    ],
+    "promociones": [
+      {
+        "nombre": "Menú para compartir",
+        "motivo": "Descuento en una selección de platos para compartir.",
+        "porcentaje": 15,
+        "fechaInicio": "2026-12-02",
+        "fechaFin": "2026-12-16"
+      }
+    ],
+    "resenias": [
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180
+    ],
+    "eventosEspeciales": [
+      {
+        "nombre": "Noches temáticas",
+        "descripcion": "Propuesta gastronómica con menú y ambientación especial.",
+        "fecha": "2026-12-12",
+        "horario": "18:00",
+        "reserva": true
+      },
+      {
+        "nombre": "Música en vivo",
+        "descripcion": "Presentación musical en vivo durante el servicio.",
+        "fecha": "2026-12-23",
+        "horario": "19:00",
+        "reserva": false
+      }
+    ]
+  },
+  {
+    "_id": 19,
+    "nombre": "Pampa y Brasas",
+    "menu": [
+      {
+        "nombre": "Ojo de bife con papas rústicas",
+        "precio": 18500,
+        "descripcion": "Corte grillado acompañado de papas al romero.",
+        "categoria": "plato principal",
+        "observacion": "Punto de cocción a elección"
+      },
+      {
+        "nombre": "Milanesa napolitana",
+        "precio": 14200,
+        "descripcion": "Milanesa cubierta con salsa de tomate y mozzarella.",
+        "categoria": "plato principal",
+        "observacion": "Incluye guarnición"
+      },
+      {
+        "nombre": "Flan casero",
+        "precio": 5200,
+        "descripcion": "Flan de vainilla con dulce de leche.",
+        "categoria": "postre",
+        "observacion": "Preparación casera"
+      },
+      {
+        "nombre": "Brownie con helado",
+        "precio": 5900,
+        "descripcion": "Brownie de chocolate acompañado de helado.",
+        "categoria": "postre",
+        "observacion": "Servido frío y caliente"
+      },
+      {
+        "nombre": "Limonada de menta",
+        "precio": 3900,
+        "descripcion": "Limonada natural con menta fresca.",
+        "categoria": "bebida",
+        "observacion": "Sin alcohol"
+      },
+      {
+        "nombre": "Agua mineral",
+        "precio": 2500,
+        "descripcion": "Agua mineral con o sin gas.",
+        "categoria": "bebida",
+        "observacion": "Presentación individual"
+      },
+      {
+        "nombre": "Risotto de hongos",
+        "precio": 11900,
+        "descripcion": "Arroz cremoso con hongos de estación.",
+        "categoria": "vegetariana",
+        "observacion": "Sin carnes"
+      },
+      {
+        "nombre": "Ensalada de estación vegana",
+        "precio": 9800,
+        "descripcion": "Vegetales frescos, legumbres y semillas.",
+        "categoria": "vegana",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Pollo grillado con vegetales",
+        "precio": 13900,
+        "descripcion": "Pollo a la plancha con vegetales asados.",
+        "categoria": "sin TACC",
+        "observacion": "Consultar protocolo de manipulación"
+      }
+    ],
+    "informacion": {
+      "direccion": "Av. Santa Fe 900, Martínez",
+      "telefono": "+54-114-7772919",
+      "horarios": {
+        "apertura": "11:00",
+        "cierre": "22:00"
+      },
+      "metodosDePago": [
+        "Efectivo",
+        "Tarjeta de débito",
+        "Tarjeta de crédito",
+        "Transferencia"
+      ]
+    },
+    "serviciosAdicionales": [
+      "estacionamiento",
+      "shows en vivo",
+      "opciones vegetarianas",
+      "pago con QR"
+    ],
+    "promociones": [
+      {
+        "nombre": "Día de la casa",
+        "motivo": "Descuento especial en una selección rotativa del menú.",
+        "porcentaje": 15,
+        "fechaInicio": "2026-11-05",
+        "fechaFin": "2026-11-19"
+      },
+      {
+        "nombre": "Menú para compartir",
+        "motivo": "Descuento en una selección de platos para compartir.",
+        "porcentaje": 25,
+        "fechaInicio": "2026-11-14",
+        "fechaFin": "2026-11-28"
+      }
+    ],
+    "resenias": [
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190
+    ],
+    "eventosEspeciales": [
+      {
+        "nombre": "Happy hour",
+        "descripcion": "Promociones especiales en bebidas y opciones seleccionadas.",
+        "fecha": "2026-11-19",
+        "horario": "18:00",
+        "reserva": false
+      }
+    ]
+  },
+  {
+    "_id": 20,
+    "nombre": "Açaí y Más",
+    "menu": [
+      {
+        "nombre": "Bowl energético",
+        "precio": 11500,
+        "descripcion": "Arroz integral, palta, garbanzos y vegetales.",
+        "categoria": "plato principal",
+        "observacion": "Aderezo aparte"
+      },
+      {
+        "nombre": "Wrap de hummus",
+        "precio": 9700,
+        "descripcion": "Wrap integral con hummus, zanahoria y hojas verdes.",
+        "categoria": "plato principal",
+        "observacion": "Opción liviana"
+      },
+      {
+        "nombre": "Flan casero",
+        "precio": 5200,
+        "descripcion": "Flan de vainilla con dulce de leche.",
+        "categoria": "postre",
+        "observacion": "Preparación casera"
+      },
+      {
+        "nombre": "Brownie con helado",
+        "precio": 5900,
+        "descripcion": "Brownie de chocolate acompañado de helado.",
+        "categoria": "postre",
+        "observacion": "Servido frío y caliente"
+      },
+      {
+        "nombre": "Limonada de menta",
+        "precio": 3900,
+        "descripcion": "Limonada natural con menta fresca.",
+        "categoria": "bebida",
+        "observacion": "Sin alcohol"
+      },
+      {
+        "nombre": "Agua mineral",
+        "precio": 2500,
+        "descripcion": "Agua mineral con o sin gas.",
+        "categoria": "bebida",
+        "observacion": "Presentación individual"
+      },
+      {
+        "nombre": "Risotto de hongos",
+        "precio": 11900,
+        "descripcion": "Arroz cremoso con hongos de estación.",
+        "categoria": "vegetariana",
+        "observacion": "Sin carnes"
+      },
+      {
+        "nombre": "Ensalada de estación vegana",
+        "precio": 9800,
+        "descripcion": "Vegetales frescos, legumbres y semillas.",
+        "categoria": "vegana",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Pollo grillado con vegetales",
+        "precio": 13900,
+        "descripcion": "Pollo a la plancha con vegetales asados.",
+        "categoria": "sin TACC",
+        "observacion": "Consultar protocolo de manipulación"
+      }
+    ],
+    "informacion": {
+      "direccion": "Villate 500, Olivos",
+      "telefono": "+54-114-7763020",
+      "horarios": {
+        "apertura": "12:00",
+        "cierre": "23:00"
+      },
+      "metodosDePago": [
+        "Efectivo",
+        "Tarjeta de débito",
+        "Tarjeta de crédito",
+        "Transferencia"
+      ]
+    },
+    "serviciosAdicionales": [
+      "pago con tarjeta",
+      "pago con QR",
+      "espacio para eventos privados"
+    ],
+    "promociones": [
+      {
+        "nombre": "Combo especial",
+        "motivo": "Precio promocional al combinar plato y bebida.",
+        "porcentaje": 25,
+        "fechaInicio": "2026-12-08",
+        "fechaFin": "2026-12-22"
+      },
+      {
+        "nombre": "Beneficio para grupos",
+        "motivo": "Promoción para mesas de cuatro personas o más.",
+        "porcentaje": 20,
+        "fechaInicio": "2026-12-17",
+        "fechaFin": "2026-12-28"
+      }
+    ],
+    "resenias": [
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200
+    ],
+    "eventosEspeciales": [
+      {
+        "nombre": "Clases de cocina",
+        "descripcion": "Clase práctica para aprender técnicas y preparar recetas.",
+        "fecha": "2026-12-26",
+        "horario": "18:00",
+        "reserva": true
+      }
+    ]
+  },
+  {
+    "_id": 21,
+    "nombre": "Sushi Nube",
+    "menu": [
+      {
+        "nombre": "Sushi variado  piezas",
+        "precio": 17200,
+        "descripcion": "Selección de rolls, nigiris y sashimis frescos.",
+        "categoria": "plato principal",
+        "observacion": "La selección puede variar"
+      },
+      {
+        "nombre": "Ramen de miso",
+        "precio": 14800,
+        "descripcion": "Caldo de miso con fideos, vegetales y huevo.",
+        "categoria": "plato principal",
+        "observacion": "Servido caliente"
+      },
+      {
+        "nombre": "Flan casero",
+        "precio": 5200,
+        "descripcion": "Flan de vainilla con dulce de leche.",
+        "categoria": "postre",
+        "observacion": "Preparación casera"
+      },
+      {
+        "nombre": "Brownie con helado",
+        "precio": 5900,
+        "descripcion": "Brownie de chocolate acompañado de helado.",
+        "categoria": "postre",
+        "observacion": "Servido frío y caliente"
+      },
+      {
+        "nombre": "Limonada de menta",
+        "precio": 3900,
+        "descripcion": "Limonada natural con menta fresca.",
+        "categoria": "bebida",
+        "observacion": "Sin alcohol"
+      },
+      {
+        "nombre": "Agua mineral",
+        "precio": 2500,
+        "descripcion": "Agua mineral con o sin gas.",
+        "categoria": "bebida",
+        "observacion": "Presentación individual"
+      },
+      {
+        "nombre": "Risotto de hongos",
+        "precio": 11900,
+        "descripcion": "Arroz cremoso con hongos de estación.",
+        "categoria": "vegetariana",
+        "observacion": "Sin carnes"
+      },
+      {
+        "nombre": "Ensalada de estación vegana",
+        "precio": 9800,
+        "descripcion": "Vegetales frescos, legumbres y semillas.",
+        "categoria": "vegana",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Pollo grillado con vegetales",
+        "precio": 13900,
+        "descripcion": "Pollo a la plancha con vegetales asados.",
+        "categoria": "sin TACC",
+        "observacion": "Consultar protocolo de manipulación"
+      }
+    ],
+    "informacion": {
+      "direccion": "Av. Fleming 700, Martínez",
+      "telefono": "+54-114-7754121",
+      "horarios": {
+        "apertura": "13:00",
+        "cierre": "24:00"
+      },
+      "metodosDePago": [
+        "Efectivo",
+        "Tarjeta de débito",
+        "Tarjeta de crédito",
+        "Transferencia"
+      ]
+    },
+    "serviciosAdicionales": [
+      "estacionamiento",
+      "shows en vivo",
+      "espacio para eventos privados"
+    ],
+    "promociones": [
+      {
+        "nombre": "Día de la casa",
+        "motivo": "Descuento especial en una selección rotativa del menú.",
+        "porcentaje": 10,
+        "fechaInicio": "2026-11-11",
+        "fechaFin": "2026-11-25"
+      },
+      {
+        "nombre": "Menú para compartir",
+        "motivo": "Descuento en una selección de platos para compartir.",
+        "porcentaje": 10,
+        "fechaInicio": "2026-11-20",
+        "fechaFin": "2026-11-28"
+      }
+    ],
+    "resenias": [
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210
+    ],
+    "eventosEspeciales": [
+      {
+        "nombre": "Degustaciones",
+        "descripcion": "Degustación guiada de una selección de platos y bebidas de la casa.",
+        "fecha": "2026-11-06",
+        "horario": "18:00",
+        "reserva": false
+      },
+      {
+        "nombre": "Happy hour",
+        "descripcion": "Promociones especiales en bebidas y opciones seleccionadas.",
+        "fecha": "2026-11-17",
+        "horario": "19:00",
+        "reserva": true
+      }
+    ]
+  },
+  {
+    "_id": 22,
+    "nombre": "La Olla Andina",
+    "menu": [
+      {
+        "nombre": "Humita en chala",
+        "precio": 10800,
+        "descripcion": "Preparación de choclo, zapallo y queso envuelta en chala.",
+        "categoria": "plato principal",
+        "observacion": "Receta regional"
+      },
+      {
+        "nombre": "Tamales salteños",
+        "precio": 11600,
+        "descripcion": "Masa de maíz rellena de carne condimentada.",
+        "categoria": "plato principal",
+        "observacion": "Porción de dos unidades"
+      },
+      {
+        "nombre": "Flan casero",
+        "precio": 5200,
+        "descripcion": "Flan de vainilla con dulce de leche.",
+        "categoria": "postre",
+        "observacion": "Preparación casera"
+      },
+      {
+        "nombre": "Brownie con helado",
+        "precio": 5900,
+        "descripcion": "Brownie de chocolate acompañado de helado.",
+        "categoria": "postre",
+        "observacion": "Servido frío y caliente"
+      },
+      {
+        "nombre": "Limonada de menta",
+        "precio": 3900,
+        "descripcion": "Limonada natural con menta fresca.",
+        "categoria": "bebida",
+        "observacion": "Sin alcohol"
+      },
+      {
+        "nombre": "Agua mineral",
+        "precio": 2500,
+        "descripcion": "Agua mineral con o sin gas.",
+        "categoria": "bebida",
+        "observacion": "Presentación individual"
+      },
+      {
+        "nombre": "Risotto de hongos",
+        "precio": 11900,
+        "descripcion": "Arroz cremoso con hongos de estación.",
+        "categoria": "vegetariana",
+        "observacion": "Sin carnes"
+      },
+      {
+        "nombre": "Ensalada de estación vegana",
+        "precio": 9800,
+        "descripcion": "Vegetales frescos, legumbres y semillas.",
+        "categoria": "vegana",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Pollo grillado con vegetales",
+        "precio": 13900,
+        "descripcion": "Pollo a la plancha con vegetales asados.",
+        "categoria": "sin TACC",
+        "observacion": "Consultar protocolo de manipulación"
+      }
+    ],
+    "informacion": {
+      "direccion": "Av. Maipú 1800, Florida",
+      "telefono": "+54-114-7745222",
+      "horarios": {
+        "apertura": "11:00",
+        "cierre": "22:00"
+      },
+      "metodosDePago": [
+        "Efectivo",
+        "Tarjeta de débito",
+        "Tarjeta de crédito",
+        "Transferencia"
+      ]
+    },
+    "serviciosAdicionales": [
+      "pago con QR",
+      "opciones vegetarianas",
+      "opciones veganas"
+    ],
+    "promociones": [
+      {
+        "nombre": "Beneficio de mediodía",
+        "motivo": "Precio promocional en un menú de mediodía.",
+        "porcentaje": 10,
+        "fechaInicio": "2026-12-14",
+        "fechaFin": "2026-12-28"
+      },
+      {
+        "nombre": "Menú para compartir",
+        "motivo": "Descuento en una selección de platos para compartir.",
+        "porcentaje": 15,
+        "fechaInicio": "2026-12-23",
+        "fechaFin": "2026-12-28"
+      }
+    ],
+    "resenias": [
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220
+    ],
+    "eventosEspeciales": [
+      {
+        "nombre": "Música en vivo",
+        "descripcion": "Presentación musical en vivo durante el servicio.",
+        "fecha": "2026-12-13",
+        "horario": "18:00",
+        "reserva": true
+      },
+      {
+        "nombre": "Clases de cocina",
+        "descripcion": "Clase práctica para aprender técnicas y preparar recetas.",
+        "fecha": "2026-12-24",
+        "horario": "19:00",
+        "reserva": false
+      }
+    ]
+  },
+  {
+    "_id": 23,
+    "nombre": "Café Magnolia",
+    "menu": [
+      {
+        "nombre": "Tostado de campo",
+        "precio": 7600,
+        "descripcion": "Pan de campo con queso y jamón cocido.",
+        "categoria": "plato principal",
+        "observacion": "Servido caliente"
+      },
+      {
+        "nombre": "Ensalada de estación",
+        "precio": 8500,
+        "descripcion": "Hojas frescas, vegetales y semillas.",
+        "categoria": "plato principal",
+        "observacion": "Consultar ingredientes"
+      },
+      {
+        "nombre": "Flan casero",
+        "precio": 5200,
+        "descripcion": "Flan de vainilla con dulce de leche.",
+        "categoria": "postre",
+        "observacion": "Preparación casera"
+      },
+      {
+        "nombre": "Brownie con helado",
+        "precio": 5900,
+        "descripcion": "Brownie de chocolate acompañado de helado.",
+        "categoria": "postre",
+        "observacion": "Servido frío y caliente"
+      },
+      {
+        "nombre": "Limonada de menta",
+        "precio": 3900,
+        "descripcion": "Limonada natural con menta fresca.",
+        "categoria": "bebida",
+        "observacion": "Sin alcohol"
+      },
+      {
+        "nombre": "Agua mineral",
+        "precio": 2500,
+        "descripcion": "Agua mineral con o sin gas.",
+        "categoria": "bebida",
+        "observacion": "Presentación individual"
+      },
+      {
+        "nombre": "Risotto de hongos",
+        "precio": 11900,
+        "descripcion": "Arroz cremoso con hongos de estación.",
+        "categoria": "vegetariana",
+        "observacion": "Sin carnes"
+      },
+      {
+        "nombre": "Ensalada de estación vegana",
+        "precio": 9800,
+        "descripcion": "Vegetales frescos, legumbres y semillas.",
+        "categoria": "vegana",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Pollo grillado con vegetales",
+        "precio": 13900,
+        "descripcion": "Pollo a la plancha con vegetales asados.",
+        "categoria": "sin TACC",
+        "observacion": "Consultar protocolo de manipulación"
+      }
+    ],
+    "informacion": {
+      "direccion": "R. Gutiérrez 700, Olivos",
+      "telefono": "+54-114-7736323",
+      "horarios": {
+        "apertura": "12:00",
+        "cierre": "23:00"
+      },
+      "metodosDePago": [
+        "Efectivo",
+        "Tarjeta de débito",
+        "Tarjeta de crédito",
+        "Transferencia"
+      ]
+    },
+    "serviciosAdicionales": [
+      "opciones vegetarianas",
+      "opciones sin TACC",
+      "shows en vivo",
+      "opciones veganas"
+    ],
+    "promociones": [
+      {
+        "nombre": "Beneficio de mediodía",
+        "motivo": "Precio promocional en un menú de mediodía.",
+        "porcentaje": 10,
+        "fechaInicio": "2026-11-17",
+        "fechaFin": "2026-11-28"
+      },
+      {
+        "nombre": "Promo de la casa",
+        "motivo": "Beneficio en platos seleccionados de la carta.",
+        "porcentaje": 20,
+        "fechaInicio": "2026-11-01",
+        "fechaFin": "2026-11-15"
+      }
+    ],
+    "resenias": [
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230
+    ],
+    "eventosEspeciales": [
+      {
+        "nombre": "Música en vivo",
+        "descripcion": "Presentación musical en vivo durante el servicio.",
+        "fecha": "2026-11-20",
+        "horario": "18:00",
+        "reserva": false
+      },
+      {
+        "nombre": "Noches temáticas",
+        "descripcion": "Propuesta gastronómica con menú y ambientación especial.",
+        "fecha": "2026-11-04",
+        "horario": "19:00",
+        "reserva": true
+      }
+    ]
+  },
+  {
+    "_id": 24,
+    "nombre": "Bottega del Gusto",
+    "menu": [
+      {
+        "nombre": "Ravioles de ricota",
+        "precio": 12500,
+        "descripcion": "Pasta casera rellena con ricota y espinaca.",
+        "categoria": "plato principal",
+        "observacion": "Salsa a elección"
+      },
+      {
+        "nombre": "Pizza margarita",
+        "precio": 11800,
+        "descripcion": "Masa de fermentación lenta, tomate, mozzarella y albahaca.",
+        "categoria": "plato principal",
+        "observacion": "Horneada a la piedra"
+      },
+      {
+        "nombre": "Flan casero",
+        "precio": 5200,
+        "descripcion": "Flan de vainilla con dulce de leche.",
+        "categoria": "postre",
+        "observacion": "Preparación casera"
+      },
+      {
+        "nombre": "Brownie con helado",
+        "precio": 5900,
+        "descripcion": "Brownie de chocolate acompañado de helado.",
+        "categoria": "postre",
+        "observacion": "Servido frío y caliente"
+      },
+      {
+        "nombre": "Limonada de menta",
+        "precio": 3900,
+        "descripcion": "Limonada natural con menta fresca.",
+        "categoria": "bebida",
+        "observacion": "Sin alcohol"
+      },
+      {
+        "nombre": "Agua mineral",
+        "precio": 2500,
+        "descripcion": "Agua mineral con o sin gas.",
+        "categoria": "bebida",
+        "observacion": "Presentación individual"
+      },
+      {
+        "nombre": "Risotto de hongos",
+        "precio": 11900,
+        "descripcion": "Arroz cremoso con hongos de estación.",
+        "categoria": "vegetariana",
+        "observacion": "Sin carnes"
+      },
+      {
+        "nombre": "Ensalada de estación vegana",
+        "precio": 9800,
+        "descripcion": "Vegetales frescos, legumbres y semillas.",
+        "categoria": "vegana",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Pollo grillado con vegetales",
+        "precio": 13900,
+        "descripcion": "Pollo a la plancha con vegetales asados.",
+        "categoria": "sin TACC",
+        "observacion": "Consultar protocolo de manipulación"
+      }
+    ],
+    "informacion": {
+      "direccion": "Italia 1500, Martínez",
+      "telefono": "+54-114-7727424",
+      "horarios": {
+        "apertura": "13:00",
+        "cierre": "24:00"
+      },
+      "metodosDePago": [
+        "Efectivo",
+        "Tarjeta de débito",
+        "Tarjeta de crédito",
+        "Transferencia"
+      ]
+    },
+    "serviciosAdicionales": [
+      "espacio para eventos privados",
+      "opciones sin TACC",
+      "opciones vegetarianas",
+      "opciones veganas",
+      "pago con QR",
+      "catering"
+    ],
+    "promociones": [
+      {
+        "nombre": "Descuento entre semana",
+        "motivo": "Descuento especial válido de lunes a jueves.",
+        "porcentaje": 15,
+        "fechaInicio": "2026-12-20",
+        "fechaFin": "2026-12-28"
+      }
+    ],
+    "resenias": [
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240
+    ],
+    "eventosEspeciales": [
+      {
+        "nombre": "Clases de cocina",
+        "descripcion": "Clase práctica para aprender técnicas y preparar recetas.",
+        "fecha": "2026-12-27",
+        "horario": "18:00",
+        "reserva": true
+      },
+      {
+        "nombre": "Música en vivo",
+        "descripcion": "Presentación musical en vivo durante el servicio.",
+        "fecha": "2026-12-11",
+        "horario": "19:00",
+        "reserva": false
+      }
+    ]
+  },
+  {
+    "_id": 25,
+    "nombre": "Puerto Vegano",
+    "menu": [
+      {
+        "nombre": "Hamburguesa de lentejas",
+        "precio": 11900,
+        "descripcion": "Medallón de lentejas con pan y vegetales.",
+        "categoria": "plato principal",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Curry de garbanzos",
+        "precio": 12800,
+        "descripcion": "Garbanzos y vegetales en curry suave con arroz.",
+        "categoria": "plato principal",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Flan casero",
+        "precio": 5200,
+        "descripcion": "Flan de vainilla con dulce de leche.",
+        "categoria": "postre",
+        "observacion": "Preparación casera"
+      },
+      {
+        "nombre": "Brownie con helado",
+        "precio": 5900,
+        "descripcion": "Brownie de chocolate acompañado de helado.",
+        "categoria": "postre",
+        "observacion": "Servido frío y caliente"
+      },
+      {
+        "nombre": "Limonada de menta",
+        "precio": 3900,
+        "descripcion": "Limonada natural con menta fresca.",
+        "categoria": "bebida",
+        "observacion": "Sin alcohol"
+      },
+      {
+        "nombre": "Agua mineral",
+        "precio": 2500,
+        "descripcion": "Agua mineral con o sin gas.",
+        "categoria": "bebida",
+        "observacion": "Presentación individual"
+      },
+      {
+        "nombre": "Risotto de hongos",
+        "precio": 11900,
+        "descripcion": "Arroz cremoso con hongos de estación.",
+        "categoria": "vegetariana",
+        "observacion": "Sin carnes"
+      },
+      {
+        "nombre": "Ensalada de estación vegana",
+        "precio": 9800,
+        "descripcion": "Vegetales frescos, legumbres y semillas.",
+        "categoria": "vegana",
+        "observacion": "100% vegetal"
+      },
+      {
+        "nombre": "Pollo grillado con vegetales",
+        "precio": 13900,
+        "descripcion": "Pollo a la plancha con vegetales asados.",
+        "categoria": "sin TACC",
+        "observacion": "Consultar protocolo de manipulación"
+      }
+    ],
+    "informacion": {
+      "direccion": "Juan Díaz de Solís 900, Vicente López",
+      "telefono": "+54-114-7718525",
+      "horarios": {
+        "apertura": "11:00",
+        "cierre": "22:00"
+      },
+      "metodosDePago": [
+        "Efectivo",
+        "Tarjeta de débito",
+        "Tarjeta de crédito",
+        "Transferencia"
+      ]
+    },
+    "serviciosAdicionales": [
+      "shows en vivo",
+      "espacio para eventos privados",
+      "estacionamiento",
+      "pago con tarjeta"
+    ],
+    "promociones": [
+      {
+        "nombre": "Beneficio para grupos",
+        "motivo": "Promoción para mesas de cuatro personas o más.",
+        "porcentaje": 20,
+        "fechaInicio": "2026-11-23",
+        "fechaFin": "2026-11-28"
+      }
+    ],
+    "resenias": [
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250
+    ],
+    "eventosEspeciales": [
+      {
+        "nombre": "Degustaciones",
+        "descripcion": "Degustación guiada de una selección de platos y bebidas de la casa.",
+        "fecha": "2026-11-07",
+        "horario": "18:00",
+        "reserva": false
+      }
+    ]
+  }
+]
